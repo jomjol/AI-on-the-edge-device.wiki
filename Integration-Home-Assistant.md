@@ -97,8 +97,8 @@ Note that you also can add it using the UI.
 
 ![grafik](https://user-images.githubusercontent.com/1783586/193472091-1484aac4-ddc2-48ba-896c-28370963fc2d.png)
 
-### Statistics
-Creating Statistics (eg. usage per day) is easy using the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
+### Statistics Graph
+Creating Statistics Graphs (eg. usage per day) is easy using the [Energy Dashboard](https://www.home-assistant.io/home-energy-management/):
 ![grafik](https://user-images.githubusercontent.com/1783586/193471893-d8ab8f5f-0906-4076-8926-8b5a69a24bce.png)
 
 Note that you need to add following entry to each MQTT sensor for this to work:
@@ -117,6 +117,9 @@ The Statistics Graph needs to have the `state_class` set to `measurement`, see h
     unit_of_measurement: l
     state_class: measurement
 ```
+
+Note that there seems to be a bug in the graph, see https://github.com/home-assistant/frontend/issues/13995!
+
 
 ### InfluxDb Graphs
 If you have setup InfluxDB already, it might be easier to fetch statistics from there, eg. daily usage:
