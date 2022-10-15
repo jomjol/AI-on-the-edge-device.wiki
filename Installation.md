@@ -1,6 +1,11 @@
 # Installation
 
-The installation depends on different steps:
+The installation requires multiple steps:
+1. Get the right hardware and wire it up
+1. Flash the firmware onto the ESP32
+1. Write the data to the SD-Card
+1. Insert the SD-Card into the ESP32 board
+1. Power/restart it. 
 
 ## Hardware
 #### ESP32-CAM
