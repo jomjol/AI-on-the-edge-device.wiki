@@ -41,7 +41,7 @@ It creates a dig-class11_xxxx_s2.tflite model, you can upload to the `config` fo
 
 ### dig-class100 / dig-cont models (digits)
 
-Fork and checkout [Tenth-of-step-of-a-meter-digit](https://github.com/haverland/Tenth-of-step-of-a-meter-digit).
+Fork and checkout [neural-network-analog-needle-readout](https://github.com/jomjol/neural-network-analog-needle-readout).
 
 All labeled images you can find under [Images](https://github.com/haverland/Tenth-of-step-of-a-meter-digit/tree/master/images)
 
