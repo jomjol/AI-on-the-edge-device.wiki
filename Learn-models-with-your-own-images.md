@@ -11,7 +11,7 @@ In order to incorporate new digits a training set of images is required. The tra
 Now wait, until you have an image of each digit of every type on the SD card. Ideally remove the SD card from the camera and search for two to three images of each digit (**not more! :-)**). The format can be jpg.
 
 
-## Collecting images for dig-class100/dig-cont
+## Collecting images for dig-class100/dig-cont/ana-class100
 
 [Collectmeterdigits](https://github.com/haverland/collectmeterdigits) and [collectmeteranalog](https://github.com/haverland/collectmeteranalog) helps you to collect the images easily. Read the project readme for detailed instructions.
 
