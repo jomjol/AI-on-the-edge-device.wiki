@@ -14,39 +14,44 @@ For the second a developer is needed to add your ROIs to the training set. See b
 _____
 
 ## 1. Correct Setup of ROI
+Please proceed in the following order:
 
-**Firstly:** Ensure a sharp image of the camera. **Be sure to adjust the focus the best you can do!**
+### 1. Image Sharpness
+Ensure a sharp image of the camera.
+**Be sure to adjust the focus the best you can do!**
 
+### 2. Horizontal Alignment
+Ensure an **exact horizontal alignment** of the number via the alignment / reference setup:
 
-
-**Secondly:** Ensure an **exact horizontal alignment** of the number via the alignment / reference setup:
-
-| Okay                           | Not Okay                           |
+| :heavy_check_mark: Okay                         | :x: Not Okay                         |
 | ------------------------------ | ---------------------------------- |
 | [[/images/alignment_okay.jpg]] | [[/images/alignment_not_okay.jpg]] |
 
-**Thirdly:** Choose the right size of the ROI:
+### 3. Right Size
+Choose the right size of the ROI:
 
-The configuration of ROIs differs a bit on the model you choose. dig-class11 - Models recognize the complete digit only. Here it is not relevant if the ROI fits the Border of the digit window.
+The configuration of ROIs differs a bit on the model you choose. Below you find the differences between the different models. Pick the one you think fits best your purpose. If you don't get to good result, try another model.
 
-### dig-class11 Configuration
+### 4. Model Selection
+#### dig-class11 Configuration
+dig-class11 - Models recognize the **complete digit only**. Here it is not relevant if the ROI fits the Border of the digit window.
 
 * By purpose there is a border of 20% of the image size around the number itself. This border is shown in the ROI setup image by the inner thinner rectangle. This rectangle should perfect around the number in the case the number is not already starting to rotate to the next position:
 
-[[/images/ROI_drawing.jpg]]
+<img width="300px" src=https://github.com/jomjol/AI-on-the-edge-device/wiki/images/ROI_drawing.jpg>
 
 |              | Example 1                         | Example 2                         |
 | ------------ | --------------------------------- | --------------------------------- |
-| **Okay**     | [[/images/bw_okay.jpg]]           | [[/images/wb_okay.jpg]]           |
-| **Not** Okay | [[/images/bw_not_okay_small.jpg]] | [[/images/wb_not_okay_small.jpg]] |
-| **Not** Okay | [[/images/bw_not_okay_big.jpg]]   | [[/images/wb_not_okay_big.jpg]]   |
+| :heavy_check_mark: **Okay**     | [[/images/bw_okay.jpg]]           | [[/images/wb_okay.jpg]]           |
+| :x: **Not** Okay | [[/images/bw_not_okay_small.jpg]] | [[/images/wb_not_okay_small.jpg]] |
+| :x: **Not** Okay | [[/images/bw_not_okay_big.jpg]]   | [[/images/wb_not_okay_big.jpg]]   |
 
 
 
 If even with a perfect alignment you don't get satisfying results, most probably your numbers are not part of the training data yet. Read in the next section how to add your meter's type of numbers to the training set.
 
 
-### dig-class100 / dig-cont Configuration
+#### dig-class100 / dig-cont Configuration
 
 These models recognize the tenths between the numbers. Therefore, the height must be set differently and more accurately.
 
@@ -63,7 +68,7 @@ Here an example:
 
 |              | Example 1                         | 
 | ------------ | --------------------------------- | 
-| **Okay**     | <img width="125" alt="dig-class100_OK" src="https://user-images.githubusercontent.com/412645/199028380-7623776e-59b9-4356-ab55-3852253609df.png">          | 
-| **Not** Okay | <img width="125" alt="dig-class100_NOK" src="https://user-images.githubusercontent.com/412645/199028469-3a69ed31-e5c9-4038-a8dc-6d44a42437ed.png"> | 
+| :heavy_check_mark: **Okay**     | <img width="125" alt="dig-class100_OK" src="https://user-images.githubusercontent.com/412645/199028380-7623776e-59b9-4356-ab55-3852253609df.png">          | 
+| :x: **Not** Okay | <img width="125" alt="dig-class100_NOK" src="https://user-images.githubusercontent.com/412645/199028469-3a69ed31-e5c9-4038-a8dc-6d44a42437ed.png"> | 
 
 
