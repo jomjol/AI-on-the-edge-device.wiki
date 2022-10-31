@@ -8,13 +8,7 @@ In order to incorporate new digits a training set of images is required. The tra
 
 [[/images/enable_log_image.jpg]]
 
-Now wait, until you have an image of each digit of every type on the SD card. Ideally remove the SD card from the camera and search for two to three images of each digit (**not more! :-)**). The format can be jpg, bmp or png.
-
-## dig-class11 models
-
-The expected reading of the image needs to be stored in the first digit of the filename. Wrongly named images need to be corrected with the right number. 
-
-The resulting training data can be zipped and send as an issue in the repository.
+Now wait, until you have an image of each digit of every type on the SD card. Ideally remove the SD card from the camera and search for two to three images of each digit (**not more! :-)**). The format can be jpg.
 
 
 ## Collecting images for dig-class100/dig-cont
