@@ -80,6 +80,7 @@ Run [Train_CNN_Analog-Readout_100-Small1_Dropout.ipynb](https://github.com/jomjo
 
 If the results are good you can share the images as pull-request. Please images only!
 
+If you not able to create a pull request or don't know what it is, open an [issue](https://github.com/jomjol/AI-on-the-edge-device/issues) and put the zipped images in it.
 
 ### Images can be rejected if
 
