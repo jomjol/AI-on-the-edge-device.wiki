@@ -1,4 +1,4 @@
-# ROI Configuration
+# ROI (Region of Interest) Configuration
 
 General remark:
 > You are using a neural network approach which is trained to fit as many different type of meters as possible. The accuracy will never be 100%. So if you see a misreading every once in a while, this cannot be fully avoided. There there are several precautions to detect this. For details see the section `PostProcessing` on the configuration page.
