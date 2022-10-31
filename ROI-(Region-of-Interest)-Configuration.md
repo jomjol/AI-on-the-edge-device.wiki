@@ -1,15 +1,15 @@
 # ROI Configuration
 
 General remark:
-
-* You are using a neural network approach which is trained to fit as many numbers as possible. The accuracy will never be 100%. So if you see a misreading every once in a while, this cannot be fully avoided.
+> You are using a neural network approach which is trained to fit as many different type of meters as possible. The accuracy will never be 100%. So if you see a misreading every once in a while, this cannot be fully avoided. There there are several precautions to detect this. For details see the section `PostProcessing` on the configuration page.
 
 Most critical for a correct detection of the numbers is
 
 1. Correct setting of the regions of interest (ROIs) for detection of the image
 2. Number type is part of the training set
 
-For the second one the developer is needed. See below on how to create new input.
+The first one must be done by yourself.
+For the second a developer is needed to add your ROIs to the training set. See below on how to create new input.
 
 _____
 
