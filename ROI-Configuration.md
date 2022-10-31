@@ -13,7 +13,7 @@ For the second one the developer is needed. See below on how to create new input
 
 _____
 
-#### 1. Correct Setup of ROI
+## 1. Correct Setup of ROI
 
 **Firstly:** Ensure a sharp image of the camera. **Be sure to adjust the focus the best you can do!**
 
@@ -26,6 +26,10 @@ _____
 | [[/images/alignment_okay.jpg]] | [[/images/alignment_not_okay.jpg]] |
 
 **Thirdly:** Choose the right size of the ROI:
+
+The configuration of ROIs differs a bit on the model you choose. dig-class11 - Models recognize the complete digit only. Here it is not relevant if the ROI fits the Border of the digit window.
+
+### dig-class11 Configuration
 
 * By purpose there is a border of 20% of the image size around the number itself. This border is shown in the ROI setup image by the inner thinner rectangle. This rectangle should perfect around the number in the case the number is not already starting to rotate to the next position:
 
@@ -41,35 +45,25 @@ _____
 
 If even with a perfect alignment you don't get satisfying results, most probably your numbers are not part of the training data yet. Read in the next section how to add your meter's type of numbers to the training set.
 
-___
 
-#### 1. Get images into the next training round
+### dig-class100 / dig-cont Configuration
 
-The neural network is trained on base of a set of images, that have been collected over time. If your digits are included or at least very similar to included images, the chance is very high that the neural network is working fine for you as well.
+These models recognize the tenths between the numbers. Therefore, the height must be set differently and more accurately.
 
-Please test the available neural network file first, before asking for an update.
+First, the width can be set as for dig-class11, i.e. 20% margin left and right.
 
-The neural network configuration is stored in the TensorFlow Lite format as `filename.tfl` or `filename.tflite` in the `/config` directory. It can be updated by uploading the new file and activating it in the `/config/config.ini` configuration.
+<img width="455" alt="ROI-setup" src="https://user-images.githubusercontent.com/412645/199028748-c48ef5bb-a8d4-4c77-9faf-763e6cf77351.png">
 
-In order to incorporate new digits a training set of images is required. The training images needs to be collected in the final setup with the help of the log settings. Enable the logging of the images in the `config.ini`. 
-Now wait, until you have an image of each digit of every type on the SD card. Ideally remove the SD card from the camera and search for two to three images of each digit (**not more! :-)**). The format can be jpg, bmp or png.
+But the height should be set to the upper and lower edge of the number window. For it you need to unlock the aspect ratio.
 
-To gather the images please use the internal log mechanism. It can be activated in the configuration:
-
-[[/images/enable_log_image.jpg]]
-
-The expected reading of the image needs to be stored in the first digit of the filename. Wrongly named images need to be corrected with the right number.
-
-| Name            | Image                       |
-| --------------- | --------------------------- |
-| 0_arbitrary.jpg | [[/images/0_arbitrary.jpg]] |
-| 3_arbitrary.jpg | [[/images/3_arbitrary.jpg]] |
-
-The resulting training data can be zipped and send as an issue in the repository.
+<img width="168" alt="unlockAspectRatio" src="https://user-images.githubusercontent.com/412645/199028590-21708ff3-15a3-4415-89b1-c2affcfce003.png">
 
 
+Here an example:
 
-Please consider the following before uploading. Otherwise the images will be rejected:
+|              | Example 1                         | 
+| ------------ | --------------------------------- | 
+| **Okay**     | <img width="125" alt="dig-class100_OK" src="https://user-images.githubusercontent.com/412645/199028380-7623776e-59b9-4356-ab55-3852253609df.png">          | 
+| **Not** Okay | <img width="125" alt="dig-class100_NOK" src="https://user-images.githubusercontent.com/412645/199028469-3a69ed31-e5c9-4038-a8dc-6d44a42437ed.png"> | 
 
-* Not more than 2-3 images per different type. I'm not going to sort several 10000 image myself (yes, they have been sent to me!!!)
-* Ensure that the size of the ROIs are set correctly. This will be handled more strictly from now on, as the increasing type of numbers needs a better quality of training data.
+
