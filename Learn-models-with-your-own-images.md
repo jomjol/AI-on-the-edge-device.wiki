@@ -25,6 +25,7 @@ The resulting training data can be zipped and send as an issue in the repository
 
 For training the model you will need a python and Jupiter installation.
 
+All current labeled images you can find under [ziffer_sortiert_raw](https://github.com/jomjol/neural-network-digital-counter-readout/tree/master/ziffer_sortiert_raw)
 
 ## dig-class11 models
 
@@ -36,7 +37,7 @@ Install all requirements for running the notebooks.
 pip install -r requirements.txt
 ```
 
-Put your labeled images into `/ziffer_raw` folder and run
+Put your labeled images into `/ziffer_sortiert_raw` folder and run
 
 1. [Image_Preparation.ipynb](https://github.com/jomjol/neural-network-digital-counter-readout/blob/master/Image_Preparation.ipynb)
 2. [Train_CNN_Digital-Readout-Small-v2.ipynb](https://github.com/jomjol/neural-network-digital-counter-readout/blob/master/Train_CNN_Digital-Readout-Small-v2.ipynb)
@@ -47,6 +48,8 @@ It creates a dig-class11_xxxx_s2.tflite model, you can upload to the `config` fo
 ## dig-class100 / dig-cont models
 
 Fork and checkout [Tenth-of-step-of-a-meter-digit](https://github.com/haverland/Tenth-of-step-of-a-meter-digit).
+
+All labeled images you can find under [Images](https://github.com/haverland/Tenth-of-step-of-a-meter-digit/tree/master/images)
 
 Install all requirements for running the notebooks.
 
