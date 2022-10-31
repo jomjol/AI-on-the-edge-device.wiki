@@ -21,7 +21,7 @@ For training the model you will need a python and Jupiter installation.
 
 All current labeled images you can find under [ziffer_sortiert_raw](https://github.com/jomjol/neural-network-digital-counter-readout/tree/master/ziffer_sortiert_raw)
 
-## dig-class11 models
+## dig-class11 models (digits)
 
 Fork and checkout [neural-network-digital-counter-readout](https://github.com/jomjol/neural-network-digital-counter-readout).
 
@@ -39,7 +39,7 @@ Put your labeled images into `/ziffer_sortiert_raw` folder and run
 It creates a dig-class11_xxxx_s2.tflite model, you can upload to the `config` folder on your device and test it. 
 
 
-## dig-class100 / dig-cont models
+## dig-class100 / dig-cont models (digits)
 
 Fork and checkout [Tenth-of-step-of-a-meter-digit](https://github.com/haverland/Tenth-of-step-of-a-meter-digit).
 
@@ -56,12 +56,32 @@ Put your labeled images into `images/collected/<typeofdevice>/<your_short>/`
 Run [dig-class100-s2.ipynb](https://github.com/haverland/Tenth-of-step-of-a-meter-digit/blob/master/dig-class100-s2.ipynb). The model to upload to your device you can find under '/output'.
 
 
+
+## ana-class100/ana-cont models (analog pointers)
+
+Fork and checkout [neural-network-analog-needle-readout](https://github.com/jomjol/neural-network-analog-needle-readout).
+
+All labeled images you can find under [data_raw_all](https://github.com/jomjol/neural-network-analog-needle-readout/tree/main/data_raw_all)
+
+Install all requirements for running the notebooks.
+
+```shell
+pip install -r requirements.txt
+```
+
+Put your labeled images into `images/collected/<typeofdevice>/<your_short>/`
+
+After every adding of images you need to run [Image_Preparation.ipynb](https://github.com/jomjol/neural-network-analog-needle-readout/blob/main/Image_Preparation.ipynb) before you train the models.
+
+Run [Train_CNN_Analog-Readout_100-Small1_Dropout.ipynb](https://github.com/jomjol/neural-network-analog-needle-readout/blob/main/Train_CNN_Analog-Readout_100-Small1_Dropout.ipynb) and/or [Train_CNN_Analog-Readout_Version-Small2.ipynb](https://github.com/jomjol/neural-network-analog-needle-readout/blob/main/Train_CNN_Analog-Readout_Version-Small2.ipynb). The model to upload to your device you can find in the project folder.
+
+
 ## Share your images
 
 If the results are good you can share the images as pull-request. Please images only!
 
 
-## Images can be rejected if
+### Images can be rejected if
 
 * As same as dig-class11 collected, more than 1000 images of your device are really to much. 
 * images are not good configured (ROIs) will be rejected. It reduces the accuracy of the networks.
