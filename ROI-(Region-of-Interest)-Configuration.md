@@ -9,7 +9,7 @@ Most critical for a correct detection of the numbers is
 2. Number type is part of the training set
 
 The first one must be done by yourself.
-For the second a developer is needed to add your ROIs to the training set. See below on how to create new input.
+For the second a developer is needed to add your ROIs to the training set. See [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
 
 _____
 
@@ -49,7 +49,7 @@ By purpose there is a border of 20% of the image size around the number itself. 
 
 
 
-If even with a perfect alignment you don't get satisfying results, most probably your numbers are not part of the training data yet. Read in the next section how to add your meter's type of numbers to the training set.
+If even with a perfect alignment you don't get satisfying results, most probably your numbers are not part of the training data yet. Read on [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) how to add your meter's type of numbers to the training set.
 
 
 #### dig-class100 / dig-cont Configuration
