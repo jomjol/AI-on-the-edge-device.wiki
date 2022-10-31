@@ -1,0 +1,75 @@
+If your device has new, different digits and the existing models don't recognize them well, you can collect your own images and train the model.
+
+The neural network is trained on base of a set of images, that have been collected over time. If your digits are included or at least very similar to included images, the chance is very high that the neural network is working fine for you as well.
+
+The neural network configuration is stored in the TensorFlow Lite format as `filename.tfl` or `filename.tflite` in the `/config` directory. It can be updated by uploading the new file and activating it in the `/config/config.ini` configuration.
+
+In order to incorporate new digits a training set of images is required. The training images needs to be collected in the final setup with the help of the log settings. Enable the logging of the images in the `config.ini`. 
+Now wait, until you have an image of each digit of every type on the SD card. Ideally remove the SD card from the camera and search for two to three images of each digit (**not more! :-)**). The format can be jpg, bmp or png.
+
+To gather the images please use the internal log mechanism. It can be activated in the configuration:
+
+[[/images/enable_log_image.jpg]]
+
+## dig-class11 models
+
+The expected reading of the image needs to be stored in the first digit of the filename. Wrongly named images need to be corrected with the right number. 
+
+The resulting training data can be zipped and send as an issue in the repository.
+
+
+## Collecting images for dig-class100/dig-cont
+
+[Collectmeterdigits](https://github.com/haverland/collectmeterdigits) and [collectmeteranalog](https://github.com/haverland/collectmeteranalog) helps you to collect the images easily. Read the project readme for detailed instructions.
+
+## Train the model
+
+For training the model you will need a python and Jupiter installation.
+
+
+## dig-class11 models
+
+Fork and checkout [neural-network-digital-counter-readout](https://github.com/jomjol/neural-network-digital-counter-readout).
+
+Install all requirements for running the notebooks.
+
+```shell
+pip install -r requirements.txt
+```
+
+Put your labeled images into `/ziffer_raw` folder and run
+
+1. [Image_Preparation.ipynb](https://github.com/jomjol/neural-network-digital-counter-readout/blob/master/Image_Preparation.ipynb)
+2. [Train_CNN_Digital-Readout-Small-v2.ipynb](https://github.com/jomjol/neural-network-digital-counter-readout/blob/master/Train_CNN_Digital-Readout-Small-v2.ipynb)
+
+It creates a dig-class11_xxxx_s2.tflite model, you can upload to the `config` folder on your device and test it. 
+
+
+## dig-class100 / dig-cont models
+
+Fork and checkout [Tenth-of-step-of-a-meter-digit](https://github.com/haverland/Tenth-of-step-of-a-meter-digit).
+
+Install all requirements for running the notebooks.
+
+```shell
+pip install -r requirements.txt
+```
+
+Put your labeled images into `images/collected/<typeofdevice>/<your_short>/`
+
+Run [dig-class100-s2.ipynb](https://github.com/haverland/Tenth-of-step-of-a-meter-digit/blob/master/dig-class100-s2.ipynb). The model to upload to your device you can find under '/output'.
+
+
+## Share your images
+
+If the results are good you can share the images as pull-request. Please images only!
+
+
+## Images can be rejected if
+
+* As same as dig-class11 collected, more than 1000 images of your device are really to much. 
+* images are not good configured (ROIs) will be rejected. It reduces the accuracy of the networks.
+* Images with too little focus will be rejected. 
+* Images with too much blur are rejected.
+
+Our models are to small to recognize everything in any quality. So we use only images of medium or good quality.
