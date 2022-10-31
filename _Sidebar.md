@@ -21,6 +21,7 @@
 * [[Integration Home Assistant]]
 * [[Gasmeter Log Downloader]]
 * [[Migrate Old Config To New Config]]
+* [[Learn models with your own images]]
 
 # Technical Background
 * [[Correction Algorithm]]
