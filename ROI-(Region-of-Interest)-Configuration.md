@@ -9,7 +9,7 @@ Most critical for a correct detection of the numbers is
 2. Number type is part of the training set
 
 The first one must be done by yourself.
-For the second a developer is needed to add your ROIs to the training set. See [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
+For the second some developer skills are needed to add your ROIs to the training set. See [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
 
 _____
 
