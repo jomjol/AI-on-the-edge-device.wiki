@@ -219,5 +219,6 @@ Without using MQTT you can set a sensor to read the value:
 Other available URLs:
 - json
 - rssi.html
+- ...
 
-See for a list of them.
+See [REST API](https://github.com/jomjol/AI-on-the-edge-device/wiki/REST-API) for a list of available URLs.
