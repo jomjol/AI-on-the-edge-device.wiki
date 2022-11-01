@@ -11,4 +11,14 @@ For an up-to-date list search the Github repository for [register_server_tflite_
 - version
 - sysinfo
 - starttime
-- 
+- reboot
+- lighton
+- lightoff
+- capture
+- capture_with_flashlight
+- save
+- log (Last part of todays log)
+- logfileact (Full log of today)
+- ota_page.html
+- log.html
+- img_tmp/alg_roi.jpg
