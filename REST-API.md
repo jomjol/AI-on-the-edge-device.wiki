@@ -1,18 +1,14 @@
 Various information is directly accessible over specific REST calls.
 
-For an up-to-date list see `register_server_tflite_uri()` in https://github.com/jomjol/AI-on-the-edge-device/blob/master/code/components/jomjol_tfliteclass/server_tflite.cpp
+For an up-to-date list search the Github repository for [register_server_tflite_uri](https://github.com/jomjol/AI-on-the-edge-device/search?q=httpd_register_uri_handler)
 
-# Latest API
-| URL Path | Description |
-|---|---|
-|  |  |
-|  |  |
-|  |  |
-
-# Legacy API
-| URL Path | Description |
-|---|---|
-|  |  |
-|  |  |
-|  |  |
-
+# Often used APIs
+- json
+- value
+- statusflow
+- rssi
+- cputemp
+- version
+- sysinfo
+- starttime
+- 
