@@ -28,13 +28,12 @@ First make sure with an MQTT client (for example [MQTT Explorer](http://mqtt-exp
 Then add a sensor for each property:
 ```yaml
 mqtt:
-  sensor:
     - state_topic: "wasserzaehler/main/value"
       name: "Watermeter Value"
       unique_id: watermeter_value
       unit_of_measurement: 'm³'
       state_class: total_increasing
-      device_class: gas # There is no class for water, use 'gas' instead
+      device_class: water # Needs Homeassistant 2022.11!
       icon: 'mdi:water'
 
     - state_topic: "wasserzaehler/main/rate"
@@ -42,7 +41,7 @@ mqtt:
       unique_id: watermeter_rate
       unit_of_measurement: 'm³'
       state_class: measurement
-      device_class: gas # There is no class for water, use 'gas' instead
+      device_class: water # Needs Homeassistant 2022.11!
       icon: 'mdi:water'
 
     - state_topic: "wasserzaehler/uptime"
@@ -51,6 +50,21 @@ mqtt:
       unit_of_measurement: 's'
       state_class: measurement
       device_class: duration
+```
+If you run the discovery once, you can also extract the information from there (MQTT Info, untested):
+```yaml
+mqtt: # Extracted form the Discovery but untested!
+  sensor:
+      - name: Value
+        unique_id: wasserzaehler-main_value
+        icon: mdi:gauge
+        state_topic: wasserzaehler/main/value
+        unit_of_measurement: m³
+        device_class: water
+        state_class: total_increasing
+        availability_topic: wasserzaehler/connection
+        payload_available: connected
+        payload_not_available: connection lost
 ```
 
 If you want to convert the `m³` to `l`, use a template sensor:
@@ -193,11 +207,17 @@ mqtt:
 
 ### With REST
 
-Without using mqtt you can set a sensor in hassio to read the value: 
+Without using MQTT you can set a sensor to read the value: 
 
 ```yml
 - platform: rest
-  resource: http://###IP###/wasserzaehler.html
+  resource: http://###IP###/value.html
   name: cold_water 
   unit_of_measurement: "l"
 ```
+
+Other available URLs:
+- json
+- rssi.html
+
+See for a list of them.
