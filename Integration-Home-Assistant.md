@@ -1,11 +1,27 @@
 # Integration into Home Assistant
-There are 2 ways to get the data into your Home Assistant:
-1. Using MQTT
+There are 3 ways to get the data into your Home Assistant:
+1. Using MQTT (Automatically Setup Entities using Homeassistant Discovery)
+1. Using MQTT (Manually Setup Entities)
 2. Using REST calls
 
 The first one is the easier way if you already have MQTT in use for other sensors.
 
-## Using MQTT
+## Using MQTT (Automatically Setup Entities using Homeassistant Discovery)
+Starting with Version `>12.0.1`, AI-on-the-edge-devices support Homeassistant Discovery. Check [here](https://www.home-assistant.io/docs/mqtt/discovery/) to learn more about it and how to enable it in Homeassistant.
+
+You also have to enable it in the MQTT settings of your device:
+
+![grafik](https://user-images.githubusercontent.com/1783586/199350781-e2a59eeb-b5bb-407b-9c0d-2aafab50daab.png)
+
+Make sure to select the right Meter Type to get the right units!
+On the next start of the device, it will send discovery topics and Homeassistant should pick them up and show them under `Settings > Integrations > MQTT`:
+
+
+
+
+
+
+### Using MQTT (Manually Setup Entities)
 First make sure with an MQTT client (for example [MQTT Explorer](http://mqtt-explorer.com/)) that MQTT works as expected and to get a list of the available topics!
 
 Then add a sensor for each property:
