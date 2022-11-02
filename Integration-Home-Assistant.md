@@ -8,7 +8,7 @@ The first one is the easier way if you already have MQTT in use.
 
 ## Using MQTT (Automatically Setup Entities using Homeassistant Discovery)
 
-:bangbang: This feature will be available with version `14`!
+:bangbang: This feature will be available with the next release!
 
 Starting with Version `>12.0.1`, AI-on-the-edge-devices support Homeassistant Discovery.
  1. Check [here](https://www.home-assistant.io/docs/mqtt/discovery/) to learn more about it and how to enable it in Homeassistant.
