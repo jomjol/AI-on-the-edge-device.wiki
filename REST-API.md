@@ -22,3 +22,9 @@ For an up-to-date list search the Github repository for [register_server_tflite_
 - ota_page.html
 - log.html
 - img_tmp/alg_roi.jpg
+
+The `value` entrypoint also support parameters:
+ - `http://<IP>/value?all=true&type=value`
+ - `http://<IP>/value?all=true&type=raw`
+ - `http://<IP>/value?all=true&type=error`
+ - `http://<IP>/value?all=true&type=prevalue`
