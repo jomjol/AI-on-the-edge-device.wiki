@@ -4,7 +4,7 @@ There are 3 ways to get the data into your Home Assistant:
 1. Using MQTT (Manually Setup Entities)
 2. Using REST calls
 
-The first one is the easier way if you already have MQTT in use for other sensors.
+The first one is the easier way if you already have MQTT in use.
 
 ## Using MQTT (Automatically Setup Entities using Homeassistant Discovery)
 Starting with Version `>12.0.1`, AI-on-the-edge-devices support Homeassistant Discovery.
