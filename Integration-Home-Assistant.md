@@ -122,7 +122,11 @@ from(bucket: "HomeAssistant")
 
 
 ## Using REST
-When using REST, Home Assistant has to periodically call an URL on the ESP32 which in return provides JSON formated data:
+When using REST, Home Assistant has to periodically call an URL on the ESP32 which in return provides the requested data.
+
+See [REST API](https://github.com/jomjol/AI-on-the-edge-device/wiki/REST-API) for a list of available URLs.
+
+The most practical one is the `json` entrypoint which provides the most relevant data JSON formated:
 `http://<IP>/json`
 This would return:
 ```JSON
@@ -134,16 +138,10 @@ This would return:
     "error": "no error",
     "rate": 0.000000,
     "timestamp": "2022-10-02T20:32:06"
+   [..]
   }
 }
 ```
-
-Instead of getting JSON, you can also access plain values using the following URLs:
- - `http://<IP>/value.html?all=true&type=value`
- - `http://<IP>/value.html?all=true&type=raw`
- - `http://<IP>/value.html?all=true&type=error`
- - `http://<IP>/value.html?all=true&type=prevalue`
-
 
 To do such a REST call, you need to create a REST sensor:
 ```yaml
@@ -170,55 +168,8 @@ See also https://community.home-assistant.io/t/rest-sensor-nested-json/243420/9
 
 
 #### Photo
-REST can also be used to show the photo the last ran:
+REST can also be used to show the photo of the last round:
+
 ![grafik](https://user-images.githubusercontent.com/1783586/193546075-b247942f-9106-47a4-a64b-42ff96dd9078.png)
 
 To access it, use `http://<IP>/img_tmp/alg_roi.jpg` resp `http://<IP>/img_tmp/raw.jpg`.
-
-***
-
-
-# old
-To add Mqtt fields to Home Assistant you have to add those into your `configuration.yaml`. I use this project for electricity meter there for I put `unit_of_measurement` "kWh". Don't forget to update your Mqtt topic instead of mines `powermeter`. In the same way you can add others if you use multiple rows reading.
-
-```yml
-mqtt:
-  sensor:
-    - name: "Main meter AIOE"
-      state_topic: "powermeter/main/value"
-      value_template: "{{ value }}"
-      unit_of_measurement: "kWh"
-      icon: "mdi:flash"
-    - name: "Main rate meter AIOE"
-      state_topic: "powermeter/main/rate"
-      value_template: "{{ value }}"
-      icon: "mdi:swap-vertical"
-    - name: "Main timestamp meter AIOE"
-      state_topic: "powermeter/main/timestamp"
-      value_template: "{{ value }}"
-      icon: "mdi:clock-outline"
-  binary_sensor:
-    - name: "Main error meter AIOE"
-      state_topic: "powermeter/main/error"
-      value_template: "{%if value != 'no error' -%}ON{%-else-%}OFF{%-endif%}"
-      json_attributes_topic: "powermeter/main/json"
-      icon: "mdi:alert-circle"
-```
-
-### With REST
-
-Without using MQTT you can set a sensor to read the value: 
-
-```yml
-- platform: rest
-  resource: http://###IP###/value.html
-  name: cold_water 
-  unit_of_measurement: "l"
-```
-
-Other available URLs:
-- json
-- rssi.html
-- ...
-
-See [REST API](https://github.com/jomjol/AI-on-the-edge-device/wiki/REST-API) for a list of available URLs.
