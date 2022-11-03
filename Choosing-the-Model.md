@@ -33,6 +33,8 @@ These models are used to get a continuous reading with intermediate states. To s
 * Advantage over dig-class11 that results continue to be calculated in the transition between digits.
 * With the ExtendedResolution option, higher accuracy is possible by adding another digit.
 
+Look [here](https://haverland.github.io/Tenth-of-step-of-a-meter-digit/) for a list of digit images used for the training 
+
 #### dig-class100 vs. dig-cont
 The difference is in the internal processing. Take the one that gives you the best results.
 
