@@ -31,6 +31,7 @@ Below you find some remarks and experiences from the community:
 | ---------------------------------------------- | ----- | ------------------------- |
 | IPUS<br/>IPS640LS0<br/>1815XBGN                |       | **okay**                  |
 | AP MEMORY<br/>6404L-3SOR<br/>1040H<br/>110089G |       | **okay**                  |
+| AP MEMORY<br/>6404L-350R<br/>1120A<br/>130027G |       | **NOT OK**<br />PSRAM not accessible|
 | ESP PSRAM16M 302020<br/>                       |       | **NOT OK**<br />2MB only! |
 
 # OV2640 - Camera
