@@ -75,7 +75,7 @@ There are several options to flash the firmware. Here three are described:
 There is a Web Installer available which will work right out of the web browser Edge and Chrome.
 You can access it with the following link: https://jomjol.github.io/AI-on-the-edge-device
 
-**This is the preferred way for beginners as it also allows access to the USB Log:**
+This is the preferred way for beginners as it also allows access to the USB Log:
 
 [<img src=https://user-images.githubusercontent.com/1783586/200926652-293e9a1c-86ec-4b79-9cef-3e6f3c47ea4b.png height=200px>](https://user-images.githubusercontent.com/1783586/200926652-293e9a1c-86ec-4b79-9cef-3e6f3c47ea4b.png)
 
