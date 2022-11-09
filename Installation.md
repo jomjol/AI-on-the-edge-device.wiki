@@ -69,28 +69,16 @@ You need:
 
 
 ### Flashing
-There are serveral options to flash the firmware. Here two are described
+There are several options to flash the firmware. Here three are described:
 
-#### 1. Using esptool in python directly
+#### 1. Web Installer
+There is a Web Installer available which will work right out of the web browser Edge and Chrome.
+You can access it with the following link: https://jomjol.github.io/AI-on-the-edge-device
 
-For this you need a python environment (e.g. Anaconda in Win10). 
-Here you need to install the esptool:
+**This is the preferred way for beginners as it also allows access to the USB Log:**
 
-```
-pip install esptool
-```
-Then connect the ESP32 with the USB-UART connector to the system, put it in bootmode and with the following command you can erase the flash and flash bootloader, partitions and firmware in two steps:
+[<img src=https://user-images.githubusercontent.com/1783586/200926652-293e9a1c-86ec-4b79-9cef-3e6f3c47ea4b.png height=200px>](https://user-images.githubusercontent.com/1783586/200926652-293e9a1c-86ec-4b79-9cef-3e6f3c47ea4b.png)
 
-```
-esptool erase_flash
-esptool write_flash 0x01000 bootloader.bin 0x08000 partitions.bin 0x10000 firmware.bin
-```
-- Maybe you need to specify the COM-port if it is not detected by default.
-- If the erase command throws the error `A fatal error occurred: ESP32 ROM does not support function erase_flash.`, your `esptool` might be too old, see https://techoverflow.net/2022/02/08/how-to-fix-esp32-a-fatal-error-occurred-esp32-rom-does-not-support-function-erase_flash/
-
-With some Python installations this may not work and you’ll receive an error, try `python -m pip install esptool` or `pip3 install esptool`
-
-Further recommendations can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
 
 #### 2. Using the Flash Tool from Espressif
 
@@ -111,6 +99,28 @@ But your ESP32 in bootloader mode and push start, then it will identify the boar
 <img src="https://raw.githubusercontent.com/jomjol/ai-on-the-edge-device/master/images/Flash_Settings.png" width="400"> 
 
 Alternatively it can be directly flashed from the development environment - here PlatformIO. But this is rather for experienced users, as the whole development chain needs to be installed for compilation.
+
+
+#### 3. Using esptool in python directly
+
+For this you need a python environment (e.g. Anaconda in Win10). 
+Here you need to install the esptool:
+
+```
+pip install esptool
+```
+Then connect the ESP32 with the USB-UART connector to the system, put it in bootmode and with the following command you can erase the flash and flash bootloader, partitions and firmware in two steps:
+
+```
+esptool erase_flash
+esptool write_flash 0x01000 bootloader.bin 0x08000 partitions.bin 0x10000 firmware.bin
+```
+- Maybe you need to specify the COM-port if it is not detected by default.
+- If the erase command throws the error `A fatal error occurred: ESP32 ROM does not support function erase_flash.`, your `esptool` might be too old, see https://techoverflow.net/2022/02/08/how-to-fix-esp32-a-fatal-error-occurred-esp32-rom-does-not-support-function-erase_flash/
+
+With some Python installations this may not work and you’ll receive an error, try `python -m pip install esptool` or `pip3 install esptool`
+
+Further recommendations can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
 
 ## SD-Card
 The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
