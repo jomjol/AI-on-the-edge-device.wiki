@@ -5,11 +5,10 @@ General remark:
 
 Most critical for a correct detection of the numbers is
 
-1. Correct setting of the regions of interest (ROIs) for detection of the image
-2. Number type is part of the training set
-
-The first one must be done by yourself.
-For the second some developer skills are needed to add your ROIs to the training set. See [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
+1. Correct setting of the **R**egions **O**f **I**nterest (ROIs) for detection of the image.
+   > This must be done by yourself!
+2. Number type is part of the training set.
+   > Have a look on the [Digital Counters](https://jomjol.github.io/neural-network-digital-counter-readout/) resp. [Analog Needles](https://jomjol.github.io/neural-network-analog-needle-readout) to check if your types are contained. Only if yours are **not** contained, you should take the effort to record them so we can add them to the training data. See [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
 
 _____
 
