@@ -70,5 +70,5 @@ The ```config.ini``` here has the same functionality and options, but a slightly
 
 ### Integration into Home Assistant
 
-Thanks to the help of the user @deadly667 here are some hints for the integration into the home assistant: [[Integration-Home-Assistent]]
+Thanks to the help of the user @deadly667 here are some hints for the integration into the home assistant: [[Integration-Home-Assistant]]
 
