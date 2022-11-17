@@ -5,6 +5,12 @@ This page shows some best practices.
 * If the LED reflections are too strong, put tape over the LED to defuse the light
 * Change the ImageSize to QVGA under "Expert mode" configuration when close enough, this will be faster and is often good enough for digital recognition.
 
+# Reflections 
+
+  * Try to get ride of the reflections by rotating the camera, so that the reflections are at positions, where no number is.
+  * By using the external LED option, you can place WS2812 LEDs freely away from the main axis.
+  * Users report, that a handy cover foil could also help
+
 # Post-processing
 * Filter out the Number "9", as "3" will often be misread for a "9" and void every number between 3 and 9 due to it being negative flow.
 * Split the readings into two, while the decimal numbers might move to fast to be recognized, at least the slower moving part will produce a correct reading.
