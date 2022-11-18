@@ -31,13 +31,17 @@ First make sure with an MQTT client (for example [MQTT Explorer](http://mqtt-exp
 Then add a sensor for each property:
 ```yaml
 mqtt:
+  sensor:
     - state_topic: "wasserzaehler/main/value"
       name: "Watermeter Value"
       unique_id: watermeter_value
       unit_of_measurement: 'm³'
       state_class: total_increasing
       device_class: water # Needs Homeassistant 2022.11!
-      icon: 'mdi:water'
+      icon: 'mdi:water-pump'
+      availability_topic: wasserzaehler/connection
+      payload_available: connected
+      payload_not_available: connection lost
 
     - state_topic: "wasserzaehler/main/rate"
       name: "Watermeter Rate"
@@ -45,7 +49,18 @@ mqtt:
       unit_of_measurement: 'm³'
       state_class: measurement
       device_class: water # Needs Homeassistant 2022.11!
-      icon: 'mdi:water'
+      icon: 'mdi:water-pump'
+      availability_topic: wasserzaehler/connection
+      payload_available: connected
+      payload_not_available: connection lost
+
+    - state_topic: "wasserzaehler/main/error"
+      name: "Watermeter Error"
+      unique_id: watermeter_error
+      icon: "mdi:water-alert"
+      availability_topic: wasserzaehler/connection
+      payload_available: connected
+      payload_not_available: connection lost    
 
     - state_topic: "wasserzaehler/uptime"
       name: "Watermeter Uptime"
@@ -53,6 +68,11 @@ mqtt:
       unit_of_measurement: 's'
       state_class: measurement
       device_class: duration
+      entity_category: diagnostic
+      icon: "mdi:timer-outline"
+      availability_topic: wasserzaehler/connection
+      payload_available: connected
+      payload_not_available: connection lost
 ```
 If you run the discovery once, you can also extract the information from there (MQTT Info, untested):
 ```yaml
@@ -73,12 +93,13 @@ mqtt: # Extracted form the Discovery but untested!
 If you want to convert the `m³` to `l`, use a template sensor:
 ```yaml
 template:
-  sensor:
-  - name: "Watermeter in l"
-    unique_id: watermeter_in_l
-    state: "{{ states('sensor.watermeter_value')|float(default=0) * 1000 }}" # Convert 1 m3 => 1000 l
-    unit_of_measurement: l
-    availability: "{{ states('sensor.watermeter_value') not in ['unknown', 'unavailable', 'none'] }}"
+  - sensor:
+    - name: "Watermeter in l"
+      unique_id: watermeter_in_l
+      icon: "mdi:gauge"
+      state: "{{ states('sensor.watermeter_value')|float(default=0) * 1000 }}" # Convert 1 m3 => 1000 l
+      unit_of_measurement: l
+      availability: "{{ states('sensor.watermeter_value') not in ['unknown', 'unavailable', 'none'] }}"
 ```
 
 If you you want to have the consumption per day, you can use an [Utility Meter](https://www.home-assistant.io/integrations/utility_meter/).
