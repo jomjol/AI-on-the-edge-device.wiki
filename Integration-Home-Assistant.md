@@ -1,12 +1,12 @@
 # Integration into Home Assistant
 There are 3 ways to get the data into your Home Assistant:
-1. Using MQTT (Automatically Setup Entities using Homeassistant Discovery)
+1. Using MQTT (Automatically Setup Entities using Homeassistant MQTT Discovery)
 1. Using MQTT (Manually Setup Entities)
 2. Using REST calls
 
 The first one is the easier way if you already have MQTT in use.
 
-## Using MQTT (Automatically Setup Entities using Homeassistant Discovery)
+## Using MQTT (Automatically Setup Entities using Homeassistant MQTT Discovery)
 
 :bangbang: This feature will be available with the next release!
 
