@@ -46,7 +46,7 @@ mqtt:
     - state_topic: "wasserzaehler/main/rate"
       name: "Watermeter Rate"
       unique_id: watermeter_rate
-      unit_of_measurement: 'm³'
+      unit_of_measurement: 'm³/min'
       state_class: measurement
       device_class: water # Needs Homeassistant 2022.11!
       icon: 'mdi:water-pump'
