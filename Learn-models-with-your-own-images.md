@@ -17,7 +17,7 @@ Now wait, until you have an image of each digit of every type on the SD card. Id
 
 ## Train the model
 
-For training the model you will need a python and Jupiter installation.
+For training the model you will need a python and Jupyter installation.
 
 All current labeled images you can find under [ziffer_sortiert_raw](https://github.com/jomjol/neural-network-digital-counter-readout/tree/master/ziffer_sortiert_raw)
 
