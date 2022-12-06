@@ -187,6 +187,15 @@ template:
     state: "{{ state_attr('sensor.gasmeter_json','main')['value'] }}"
     unit_of_measurement: 'm³'
 
+  - name: "Watermeter Value from JSON"
+    unique_id: water_meter_value_from_json
+     state: >-
+            {{ state_attr('sensor.watermeter_json','main')['value'] | float }}
+     unit_of_measurement: 'm³'
+     device_class: water
+     state_class: total_increasing
+     icon: mdi:gauge
+
 ```
 See also https://community.home-assistant.io/t/rest-sensor-nested-json/243420/9
 
