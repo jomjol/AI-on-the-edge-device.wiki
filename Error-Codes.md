@@ -2,8 +2,6 @@ This page lists the possible error codes, their meaning and possible solutions.
 
 The effective error codes can be found [here](https://github.com/jomjol/AI-on-the-edge-device/blob/rolling/code/components/jomjol_helper/Helper.h).
 
-
-
 # Critical Errors
 Those Errors make the normal operation of the device impossible.
 Most likely they are caused by a hardware issue!
@@ -25,4 +23,10 @@ This usually is because on of the following reasons:
 # Non-Critical Errors
 Those Errors can be caused by an error during initialization. It is possible that the error has no impact at all or that a reboot solves it.
 
-##
+## `0x00000100` Cam Framebuffer bad
+The firmware was unable to initialize the Camera Framebuffer.
+The firmware will continue to work, but other consequential error might arise.
+A reboot of the device might help.
+
+## `0x00000200` NTP failed
+The firmware failed to get the world time from an NTP server. The firmware will continue to work, but has a wrong time.
