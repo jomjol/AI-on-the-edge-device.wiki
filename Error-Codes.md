@@ -7,8 +7,13 @@ Those Errors make the normal operation of the device impossible.
 Most likely they are caused by a hardware issue!
 
 ## `0x00000001` PSRAM bad
-Your device most likely has no PSRAM or it is too small (needs to have at least 4 MBytes)!
+Your device most likely has no PSRAM at all or it is too small (needs to have at least 4 MBytes)!
 See https://github.com/jomjol/AI-on-the-edge-device/wiki/Hardware-Compatibility
+Usually the log shows something like this:
+```
+psram: PSRAM ID read error: 0xffffffff
+cpu_start: Failed to init external RAM!
+```
 
 ## `0x00000002` Heap too small
 The firmware failed to allocate enough memory. This most likely is a consequential error of a bad PSRAM!
