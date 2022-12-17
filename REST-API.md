@@ -29,3 +29,6 @@ The `value` entrypoint also support parameters:
  - `http://<IP>/value?all=true&type=raw`
  - `http://<IP>/value?all=true&type=error`
  - `http://<IP>/value?all=true&type=prevalue`
+
+The `save` entrypoint also support parameters:
+ - `http://<IP>/save?filename=test.jpg&delay=3`
