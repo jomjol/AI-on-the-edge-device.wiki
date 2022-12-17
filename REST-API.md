@@ -9,8 +9,7 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 - value
 - statusflow
 - rssi
-- cputemp
-- version
+- cpu_temperature
 - sysinfo
 - starttime
 - reboot
