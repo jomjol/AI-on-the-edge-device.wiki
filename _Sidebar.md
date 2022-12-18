@@ -26,6 +26,7 @@
 # Technical Background
 * [[Correction Algorithm]]
 * [[Integrated Functions]]
+* [[Release creation]]
 
 # Neural Network Background
 * [[Neural Network Types]]
