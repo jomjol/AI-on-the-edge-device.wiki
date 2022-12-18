@@ -3,7 +3,7 @@
 General Remark: similar "looking" Board can have major differences:
 
 - Processor
-- Ram (Size! & Type) -> this Project needs 4MB RAM!
+- Ram (Size! & Type) -> this Project needs at least 4MB RAM!
 - Flashrom
 - Camera Modules
 - Onboard/External Antenna
@@ -31,6 +31,7 @@ Below you find some remarks and experiences from the community:
 | ---------------------------------------------- | ----- | ------------------------- |
 | IPUS<br/>IPS640LS0<br/>1815XBGN                |       | **okay**                  |
 | AP MEMORY<br/>6404L-3SOR<br/>1040H<br/>110089G |       | **okay**                  |
+| AP MEMORY<br/>6404L-3SQR<br/>12205<br/>150047G |       | **okay**<br />8MB              |
 | AP MEMORY<br/>6404L-350R<br/>1120A<br/>130027G |       | **NOT OK**<br />PSRAM not accessible|
 | AP MEMORY<br/>6404L-3SQR<br/>13100<br/>180026G|       | **NOT OK**<br />PSRAM not accessible|
 | AP MEMORY<br/>6404L-3SQR<br/>11207<br/>130024G|       | **NOT OK**<br />PSRAM not accessible|
@@ -44,7 +45,7 @@ The experience with the camera only is based on single modules. It is well possi
 | -------------------------- | ----- | --------------------------------- |
 | TY-OV2<br/>640-V2.0        |       | **okay**                          |
 | DCX-OV2<br/>640-V2         |       | **okay**                          |
-| DC-26<br/>40-V3            |       | **okay**: 2x<br/>**NOT OKAY:** 1x |
+| DC-26<br/>40-V3            |       | **okay**: 3x<br/>**NOT OKAY:** 1x |
 
 
 
@@ -52,7 +53,7 @@ The experience with the camera only is based on single modules. It is well possi
 
 | Module                                                       | Image | Status                         |
 | ------------------------------------------------------------ | ----- | ------------------------------ |
-| ESP32CAM<br/>Different versions on the market! Especially the PSRAM is sometimes labeled wrong (Label: 4MB, Real: only 2 MB --> will not work!) |       | **okay**<br />with 4 MB PSRAM! |
+| ESP32CAM<br/>Different versions on the market! Especially the PSRAM is sometimes labeled wrong (Label: 4MB, Real: only 2 MB --> will not work!) |       | **okay**<br />with >=4 MB PSRAM! |
 | ESP32-S3-EYE<br />No Flash LED, pins different used (e.g. LCD diskplay) |       | **NOT OKAY**                   |
 
 
@@ -67,6 +68,7 @@ It is observed, that smaller cards (up to 4 GB) tend to be more stable and large
 
 Please add links to stores of which you know they work:
  - https://arduino-projekte.info/produkt/esp32-cam-v2-integriertem-ch340-mit-ov2640-kamera-modul/ ? See https://github.com/jomjol/AI-on-the-edge-device/discussions/1041
+- https://www.amazon.de/-/en/gp/product/B0B51CQ13R
  - ...
 
 # Weak Wifi
