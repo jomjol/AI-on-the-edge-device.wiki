@@ -20,11 +20,11 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 * ### json
 
 * ### value
-The `value` entrypoint also support parameters:
- - `http://<IP>/value?all=true&type=value`
- - `http://<IP>/value?all=true&type=raw`
- - `http://<IP>/value?all=true&type=error`
- - `http://<IP>/value?all=true&type=prevalue`
+> The `value` entrypoint also support parameters:
+>  - `http://<IP>/value?all=true&type=value`
+>  - `http://<IP>/value?all=true&type=raw`
+>  - `http://<IP>/value?all=true&type=error`
+>  - `http://<IP>/value?all=true&type=prevalue`
 
 * ### img_tmp/alg_roi.jpg
 
@@ -49,8 +49,8 @@ The `value` entrypoint also support parameters:
 * ### capture_with_flashlight
 
 * ### save
-The `save` entrypoint also support parameters:
- - `http://<IP>/save?filename=test.jpg&delay=3`
+> The `save` entrypoint also support parameters:
+>  - `http://<IP>/save?filename=test.jpg&delay=3`
 
 ## Logs
 * ### log (Last part of todays log)
