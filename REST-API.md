@@ -6,18 +6,18 @@ For an up-to-date list search the Github repository for [registered handlers](ht
 Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 
 ## Control
-- ### flow_start
+* ### flow_start
 
-- ### gpio
+* ### gpio
 The `gpio` entrypoint also support parameters:
 - `/GPIO?GPIO=12&Status=high`
 
-- ### reboot
+* ### reboot
 
 ## Results
-### json
+* ### json
 
-### value
+* ### value
 The `value` entrypoint also support parameters:
  - `http://<IP>/value?all=true&type=value`
  - `http://<IP>/value?all=true&type=raw`
