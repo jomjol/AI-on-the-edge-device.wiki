@@ -12,9 +12,9 @@ The following parameters have to be defined:
 * RetainFlag (optional)
 
 # Published topics
-MainTopic/{published topics}, e.g. watermeter/status
 
 ## Status
+`MainTopic`/{status topic}, e.g. `watermeter/status`
 * ### Connection
 
 * ### Interval
@@ -36,6 +36,7 @@ MainTopic/{published topics}, e.g. watermeter/status
 * ### Status
 
 ## Result
+`MainTopic`/{NumberName}/{result topic}, e.g. `watermeter/main/value`
 * ### Value
 
 * ### Raw
@@ -59,16 +60,16 @@ MainTopic/{published topics}, e.g. watermeter/status
 
 ## GPIO
 * ### GPIO/GPIO{PinNumber}
-> Depending on device configuration (Settings --> Configuration --> Chapter "GPIO")
+> Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
 
 
 # Subscibed topics
-MainTopic/{subscribed topics}, e.g. watermeter/ctrl/flow_start
+`MainTopic`/{subscribed topic}, e.g. `watermeter/ctrl/flow_start`
 
 ## Control
 
-* ### CTRL/flow_start
+* ### Ctrl/flow_start
 > Trigger a flow start by publishing to this topic (any character, length > 0)
 
 * ### GPIO/GPIO{PinNumber}
-> Depending on device configuration (Settings --> Configuration --> Chapter "GPIO")
+> Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
