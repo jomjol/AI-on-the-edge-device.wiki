@@ -1,7 +1,7 @@
 # General Information
 The device is capable to register to a MQTT broker to publish data and subscribe to specific topics.
 
-The MQTT service has to be enabled and configured properly in the device configuration via web interface (`Settings -> Configuration --> section "MQTT"`)
+The MQTT service has to be enabled and configured properly in the device configuration via web interface (`Settings` -> `Configuration` -> section `MQTT`)
 
 The following parameters have to be defined:
 * URI
