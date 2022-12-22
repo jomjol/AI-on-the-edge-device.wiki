@@ -9,8 +9,10 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 * ### flow_start
 
 * ### gpio
-The `gpio` entrypoint also support parameters:
-- `/GPIO?GPIO=12&Status=high`
+> The `gpio` entrypoint also support parameters:
+> - `/GPIO?GPIO=12&Status=high`
+
+* ### ota_page.html
 
 * ### reboot
 
@@ -24,37 +26,35 @@ The `value` entrypoint also support parameters:
  - `http://<IP>/value?all=true&type=error`
  - `http://<IP>/value?all=true&type=prevalue`
 
-### img_tmp/alg_roi.jpg
+* ### img_tmp/alg_roi.jpg
 
 ## Status
-### statusflow
+* ### statusflow
 
-### rssi
+* ### rssi
 
-### cpu_temperature
+* ### cpu_temperature
 
-### sysinfo
+* ### sysinfo
 
-### starttime
-
-
+* ### starttime
 
 ## Camera
-### lighton
+* ### lighton
 
-### lightoff
+* ### lightoff
 
-### capture
+* ### capture
 
-### capture_with_flashlight
+* ### capture_with_flashlight
 
-### save
+* ### save
 The `save` entrypoint also support parameters:
  - `http://<IP>/save?filename=test.jpg&delay=3`
 
 ## Logs
-### log (Last part of todays log)
+* ### log (Last part of todays log)
 
-### logfileact (Full log of today)
+* ### logfileact (Full log of today)
 
-### log.html
+* ### log.html
