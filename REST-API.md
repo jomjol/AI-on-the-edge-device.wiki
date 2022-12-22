@@ -24,6 +24,7 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 - ota_page.html
 - log.html
 - img_tmp/alg_roi.jpg
+- gpio
 
 The `value` entrypoint also support parameters:
  - `http://<IP>/value?all=true&type=value`
@@ -33,3 +34,6 @@ The `value` entrypoint also support parameters:
 
 The `save` entrypoint also support parameters:
  - `http://<IP>/save?filename=test.jpg&delay=3`
+
+The `GPIO` entrypoint also support parameters:
+/GPIO?GPIO=12&Status=high
