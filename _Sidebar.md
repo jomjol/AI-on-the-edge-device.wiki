@@ -17,6 +17,7 @@
 * [[Install-a-rolling-(unstable)-release]]
 * [[External LED]]
 * [[REST API]]
+* [[MQTT API]]
 * [[Gasmeter Log Downloader]]
 * [[Integration Home Assistant]]
 * [[Gasmeter Log Downloader]]
