@@ -37,6 +37,7 @@ The following parameters have to be defined:
 
 ## Result
 `MainTopic`/{NumberName}/{result topic}, e.g. `watermeter/main/value`
+
 * ### Value
 
 * ### Raw
@@ -56,12 +57,13 @@ The following parameters have to be defined:
 * ### Timestamp
 
 * ### JSON
-> All relevant results in JSON syntax
+  All relevant results in JSON syntax
 
 ## GPIO
 `MainTopic`/{GPIO topic}, e.g. `watermeter/GPIO/GPIO12`
+
 * ### GPIO/GPIO{PinNumber}
-> Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
+  Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
 
 
 # Subscibed topics
@@ -70,7 +72,7 @@ The following parameters have to be defined:
 ## Control
 
 * ### Ctrl/flow_start
-> Trigger a flow start by publishing to this topic (any character, length > 0)
+  Trigger a flow start by publishing to this topic (any character, length > 0)
 
 * ### GPIO/GPIO{PinNumber}
-> Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
+  Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
