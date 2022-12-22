@@ -28,7 +28,8 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 >  - `http://<IP>/value?all=true&type=error`
 >  - `http://<IP>/value?all=true&type=prevalue`
 
-* ### img_tmp/alg_roi.jpg (Last captured picture)
+* ### img_tmp/alg_roi.jpg
+> --> Last captured picture
 
 ## Status
 * ### statusflow
@@ -57,8 +58,10 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 >  - `http://<IP>/save?filename=test.jpg&delay=3`
 
 ## Logs
-* ### log (Last part of todays log)
+* ### log 
+> --> Last part of todays log
 
-* ### logfileact (Full log of today)
+* ### logfileact 
+> --> Full log of today
 
 * ### log.html
