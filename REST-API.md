@@ -32,3 +32,6 @@ The `value` entrypoint also support parameters:
 
 The `save` entrypoint also support parameters:
  - `http://<IP>/save?filename=test.jpg&delay=3`
+
+To trigger a flow start the follwoing API can be called:
+- flow_start
