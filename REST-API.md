@@ -12,7 +12,7 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 > The `gpio` entrypoint also support parameters:
 > - `/GPIO?GPIO=12&Status=high`
 
-* ### ota_page.html
+* ### ota
 
 * ### reboot
 
@@ -26,7 +26,7 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 >  - `http://<IP>/value?all=true&type=error`
 >  - `http://<IP>/value?all=true&type=prevalue`
 
-* ### img_tmp/alg_roi.jpg
+* ### img_tmp/alg_roi.jpg (Last captured picture)
 
 ## Status
 * ### statusflow
@@ -38,6 +38,8 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 * ### sysinfo
 
 * ### starttime
+
+* ### uptime
 
 ## Camera
 * ### lighton
