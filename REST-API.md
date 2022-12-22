@@ -14,6 +14,8 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 
 * ### ota
 
+* ### ota_page.html
+
 * ### reboot
 
 ## Results
