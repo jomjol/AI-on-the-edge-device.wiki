@@ -29,7 +29,7 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 >  - `http://<IP>/value?all=true&type=prevalue`
 
 * ### img_tmp/alg_roi.jpg
-> --> Last captured picture
+> Last captured picture
 
 ## Status
 * ### statusflow
@@ -59,9 +59,9 @@ Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 
 ## Logs
 * ### log 
-> --> Last part of todays log
+> Last part of todays log
 
 * ### logfileact 
-> --> Full log of today
+> Full log of today
 
 * ### log.html
