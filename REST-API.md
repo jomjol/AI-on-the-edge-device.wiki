@@ -5,21 +5,22 @@ For an up-to-date list search the Github repository for [registered handlers](ht
 # Often used APIs
 Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 
-- flow_start
+## flow_start
 
-- json
+## json
 
-- value
+## value
 The `value` entrypoint also support parameters:
  - `http://<IP>/value?all=true&type=value`
  - `http://<IP>/value?all=true&type=raw`
  - `http://<IP>/value?all=true&type=error`
  - `http://<IP>/value?all=true&type=prevalue`
 
-- statusflow
+## statusflow
 
-- rssi
-- cpu_temperature
+## rssi
+
+## cpu_temperature
 - sysinfo
 - starttime
 - reboot
