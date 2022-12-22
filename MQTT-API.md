@@ -5,8 +5,8 @@ The MQTT service has to be enabled and configured properly in the device configu
 
 The following parameters have to be defined:
 * URI
-* MainTopic
-* ClientID
+* MainTopic (optional, if not set, the hostname is used)
+* ClientID (optional, if not set, `AIOTED-` + the MAC address get used to make sure the ID is unique)
 * User (optional)
 * Password (optional)
 * RetainFlag (optional)
