@@ -59,6 +59,7 @@ The following parameters have to be defined:
 > All relevant results in JSON syntax
 
 ## GPIO
+`MainTopic`/{GPIO topic}, e.g. `watermeter/GPIO/GPIO12`
 * ### GPIO/GPIO{PinNumber}
 > Depending on device configuration (`Settings` --> `Configuration` --> Chapter `GPIO`)
 
