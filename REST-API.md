@@ -35,5 +35,5 @@ The `value` entrypoint also support parameters:
 The `save` entrypoint also support parameters:
  - `http://<IP>/save?filename=test.jpg&delay=3`
 
-The `GPIO` entrypoint also support parameters:
-/GPIO?GPIO=12&Status=high
+The `gpio` entrypoint also support parameters:
+- `/GPIO?GPIO=12&Status=high`
