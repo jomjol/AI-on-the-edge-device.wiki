@@ -5,6 +5,7 @@ For an up-to-date list search the Github repository for [register_server_tflite_
 # Often used APIs
 Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 
+- flow_start
 - json
 - value
 - statusflow
@@ -32,6 +33,3 @@ The `value` entrypoint also support parameters:
 
 The `save` entrypoint also support parameters:
  - `http://<IP>/save?filename=test.jpg&delay=3`
-
-To trigger a flow start the follwoing API can be called:
-- flow_start
