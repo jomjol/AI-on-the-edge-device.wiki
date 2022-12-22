@@ -5,21 +5,14 @@ For an up-to-date list search the Github repository for [registered handlers](ht
 # Often used APIs
 Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
 
-Various information is directly accessible over specific REST calls.
+## Control
+- ### flow_start
 
-For an up-to-date list search the Github repository for [registered handlers](https://github.com/jomjol/AI-on-the-edge-device/search?q=camuri.uri)
-
-# Often used APIs
-Just append them to the IP, separated with a `/`, eg. `http://192.168.1.1/json`
-
-##Control
-## flow_start
-
-- gpio
+- ### gpio
 The `gpio` entrypoint also support parameters:
 - `/GPIO?GPIO=12&Status=high`
 
-### reboot
+- ### reboot
 
 ## Results
 ### json
