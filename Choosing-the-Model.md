@@ -50,5 +50,8 @@ For pointers on water meters use the analog models. You can only choose between 
 
 * for all analogue pointers, especially for water meters.
 * With the ExtendedResolution option, higher accuracy is possible by adding another digit.
+
+Look [here](https://jomjol.github.io/neural-network-analog-needle-readout/) for a list of pointer images used for the training
+
 #### ana-class100 vs. ana-cont
 The difference is in the internal processing. Take the one that gives you the best results. Both models learn from the same data.
