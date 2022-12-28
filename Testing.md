@@ -39,3 +39,6 @@ Alternativ you can run it in console/terminal with `platformio test --environmen
 In my environment the serial terminal not opens. I have to do it for myself. You will see much logging. If any test fails it logs it out. Else it logs all test passed in the end.
 
 
+## Troubleshooting
+
+If you test very much cases in one function, the device runs in stackoverflow and an endless boot. Reduce the count of test cases or split the test function in multiple functions.
