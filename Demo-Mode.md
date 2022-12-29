@@ -34,3 +34,36 @@ demo/
   520.9351.jpg
   ```
 
+## Recoding
+To record real images of a meter, you have to periodically fetch `http://<IP>/img_tmp/raw.jpg`.
+
+To automate this, you can use the following shell script (Linux only):
+```
+#!/bin/bash
+
+while [[ true ]]; do
+    echo "fetching value..."
+    wget -q http://192.168.1.151/value -O value.txt
+
+    value=`cat value.txt`
+    echo "Value: $value"
+    
+    diff=`diff value.txt value_previous.txt`
+    changed=$?
+    #echo "Diff: $diff"
+    
+    if [[ $changed -ne 0 ]]; then
+        echo "Value changed:"
+        echo $diff
+        echo "fetching image..."
+        wget -q http://192.168.1.151/img_tmp/raw.jpg -O $value.jpg
+    else
+        echo "Value did not change, skipping image fetching!"
+    fi
+    
+    cp value.txt value_previous.txt
+    
+    echo "waiting 10s..."
+    sleep 60
+done
+```
