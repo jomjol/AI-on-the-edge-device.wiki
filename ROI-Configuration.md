@@ -1,14 +1,14 @@
 # ROI (Region of Interest) Configuration
 
 General remark:
-> You are using a neural network approach which is trained to fit as many different type of meters as possible. The accuracy will never be 100%. So if you see a misreading every once in a while, this cannot be fully avoided. There there are several precautions to detect this. For details see the section `PostProcessing` on the configuration page.
+> You are using a neural network approach which is trained to fit as many different type of meters as possible. The accuracy will never be 100%. It is normal to see a missing reading once in a while. There there are several precautions to detect this. For details see the section `PostProcessing` on the configuration page.
 
-Most critical for a correct detection of the numbers is
+The most critical settings for accurate detection are:
 
 1. Correct setting of the **R**egions **O**f **I**nterest (ROIs) for detection of the image.
-   > This must be done by yourself!
+   > This must be done manually for each meter!
 2. Number type is part of the training set.
-   > Have a look on the [Digital Counters](https://jomjol.github.io/neural-network-digital-counter-readout/) resp. [Analog Needles](https://jomjol.github.io/neural-network-analog-needle-readout) to check if your types are contained. Only if yours are **not** contained, you should take the effort to record them so we can add them to the training data. See [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
+   > Have a look on the [Digital Counters](https://jomjol.github.io/neural-network-digital-counter-readout/) resp. [Analog Needles](https://jomjol.github.io/neural-network-analog-needle-readout) to check if your types are contained. If your number types are **not** contained, you should take the effort to record them so we can add them to the training data. See: [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) on how to create new input.
 
 _____
 
