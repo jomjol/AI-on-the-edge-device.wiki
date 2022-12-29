@@ -13,6 +13,7 @@
 * [[Choosing the Model]]
 * [[Configuration Parameter Details]]
 * [[Watermeter-specific-analog---digital-transition]]
+* [[Demo-Mode]]
 
 # Advanced
 * [[Install-a-rolling-(unstable)-release]]
