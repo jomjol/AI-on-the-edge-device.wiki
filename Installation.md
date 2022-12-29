@@ -126,7 +126,7 @@ Further recommendations can be found on the [espressif webpage](https://docs.esp
 The program expects a SD-Card installed with certain directory and file structure in order to work properly.
 For the first setup take the `initial_esp32_setup_*.zip` from the [Release](https://github.com/jomjol/AI-on-the-edge-device/releases) page and extract the content of the contained `sd-card.zip` onto your SD-Card.
 
-This must only be done once as furter updates of the SD-Card are possible with the OTA Update.
+This must only be done once as further updates of the SD-Card are possible with the OTA Update.
 
 ### :bangbang: Attention :bangbang: 
 
