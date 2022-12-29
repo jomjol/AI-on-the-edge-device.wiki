@@ -8,6 +8,14 @@ For the reference image and the alignment also the first image gets used.
 
 Once the last image got reached, it starts again with the first one.
 
+
+## Example Demo
+You can use the following demo or create your own one.
+Just install it using the OTA Update functionality.
+
+ - [demo.zip](https://github.com/jomjol/AI-on-the-edge-device/files/10320454/demo.zip)
+
+
 ## SD-Card Structure
 ```
 demo/
@@ -25,3 +33,4 @@ demo/
   520.9086.jpg
   520.9351.jpg
   ```
+
