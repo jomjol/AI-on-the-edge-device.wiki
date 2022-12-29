@@ -13,7 +13,7 @@ Once the last image got reached, it starts again with the first one.
 You can use the following demo or create your own one.
 Just install it using the OTA Update functionality.
 
- - [demo.zip](https://github.com/jomjol/AI-on-the-edge-device/files/10320454/demo.zip)
+ - [demo.zip](https://github.com/jomjol/AI-on-the-edge-device/files/10320454/demo.zip) (this is just a zip of [this](https://github.com/jomjol/AI-on-the-edge-device/tree/master/code) folder in the repo)
 
 
 ## SD-Card Structure
