@@ -63,7 +63,7 @@ while [[ true ]]; do
     
     cp value.txt value_previous.txt
     
-    echo "waiting 10s..."
+    echo "waiting 60s..."
     sleep 60
 done
 ```
