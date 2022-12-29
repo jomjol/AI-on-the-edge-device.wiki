@@ -26,7 +26,7 @@ demo/
 ```
 
 - The jpg files can have any name
-- The jpeg files must be smaller than 30'000 bytes
+- The jpg files must be smaller than 30'000 bytes
 - The `files.txt` must contains a list of those files, eg:
   ```
   520.8983.jpg
