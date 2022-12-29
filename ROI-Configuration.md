@@ -28,15 +28,15 @@ Ensure an **exact horizontal alignment** of the number via the alignment / refer
 | ------------------------------ | ---------------------------------- |
 | [[/images/alignment_okay.jpg]] | [[/images/alignment_not_okay.jpg]] |
 
-### 3. Right Size
+### 3. Correct Size for ROI
 Choose the right size of the ROI:
-> The configuration of ROIs differs a bit on the model you choose. Below you find the differences between the different models. Pick the one you think fits best your purpose. If you don't get to good result, try another model.
+> The configuration of ROIs differs a bit on the model you choose. Below you find the differences between the different AI models. Pick the one you think fits best your purpose. If you don't get to good result, try another model.
 
 ### 4. Model Selection
 #### dig-class11 Configuration
 dig-class11 - Models recognize the **complete digit only**. Here it is not relevant if the ROI fits the Border of the digit window.
 
-By purpose there is a border of 20% of the image size around the number itself. This border is shown in the ROI setup image by the inner thinner rectangle. This rectangle should perfect around the number in the case the number is not already starting to rotate to the next position:
+For this model, there should be a border of 20% of the image size around the number itself. This border is shown in the ROI setup image by the inner thinner rectangle. This rectangle should fit perfectly around the number when the number has not started to rotate to the next position: 
 
 <img width="300px" src=https://github.com/jomjol/AI-on-the-edge-device/wiki/images/ROI_drawing.jpg>
 
@@ -48,18 +48,18 @@ By purpose there is a border of 20% of the image size around the number itself. 
 
 
 
-If even with a perfect alignment you don't get satisfying results, most probably your numbers are not part of the training data yet. Read on [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) how to add your meter's type of numbers to the training set.
+If you have perfect alignment you and are not getting satisfying results, most probably your numbers are not part of the training data yet. Read on [Learn models with your own images](https://github.com/jomjol/AI-on-the-edge-device/wiki/Learn-models-with-your-own-images) how to add your meter's type of numbers to the training set.
 
 
 #### dig-class100 / dig-cont Configuration
 
-These models recognize the tenths (fractions) between the numbers. Therefore, the height must be set differently and more accurately.
+These models recognize the tenths (fractions) between the numbers. This model requires a different ROI setup; the height must be set differently and more accurately.
 
 First, the width can be set as for dig-class11, i.e. 20% margin left and right.
 
 <img width="455" alt="ROI-setup" src="https://user-images.githubusercontent.com/412645/199028748-c48ef5bb-a8d4-4c77-9faf-763e6cf77351.png">
 
-But the height should be set to the upper and lower edge of the number window. For it you need to unlock the aspect ratio:
+The height of the outer rectangle should be set to the upper and lower edge of the number window. To achieve this setting, you need to unlock the aspect ratio:
 
 <img width="168" alt="unlockAspectRatio" src="https://user-images.githubusercontent.com/412645/199028590-21708ff3-15a3-4415-89b1-c2affcfce003.png">
 
