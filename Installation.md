@@ -123,7 +123,10 @@ With some Python installations this may not work and you’ll receive an error, 
 Further recommendations can be found on the [espressif webpage](https://docs.espressif.com/projects/esptool/en/latest/esp32/installation.html)
 
 ## SD-Card
-The program expects a SD-Card installed with certain directory and file structure in order to work properly. For the first setup make a copy of the SD-Card [subdirectory](https://github.com/jomjol/AI-on-the-edge-device/tree/master/sd-card) to the root of the sd-card.
+The program expects a SD-Card installed with certain directory and file structure in order to work properly.
+For the first setup take the `initial_esp32_setup_*.zip` from the [Release](https://github.com/jomjol/AI-on-the-edge-device/releases) page and extract the content of the contained `sd-card.zip` onto your SD-Card.
+
+This must only be done once as furter updates of the SD-Card are possible with the OTA Update.
 
 ### :bangbang: Attention :bangbang: 
 
