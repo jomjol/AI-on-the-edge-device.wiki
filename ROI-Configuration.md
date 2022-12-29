@@ -18,8 +18,8 @@ Please proceed in the following order!
 Don't forget to save after each step!
 
 ### 1. Image Sharpness
-Ensure a sharp image of the camera.
-**Be sure to adjust the focus the best you can do!**
+Ensure a sharp image of the camera by adjusting the focal length of the ESP OV2640 camera. 
+**Adjust the focus for the clearest possible image** See [these instructions](https://github.com/jomjol/water-meter-picture-provider/blob/master/ESP32-CAM_Lens_Modification.md) for help.
 
 ### 2. Horizontal Alignment
 Ensure an **exact horizontal alignment** of the number via the alignment / reference setup:
