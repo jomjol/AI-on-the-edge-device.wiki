@@ -1,13 +1,12 @@
 For Demo and Testing Purpose, the device can use pre-recorded images.
 
-You need to enable it in the configuration and also provide the needed files on the SD-Card.
+You need to enable it in the configuration (`TakeImage > Demo`) and also provide the needed files on the SD-Card.
 
 One image per round gets used, starting with the first image for the first round.
 
 For the reference image and the alignment also the first image gets used.
 
 Once the last image got reached, it starts again with the first one.
-
 
 ## Example Demo
 You can use the following demo or create your own one.
@@ -67,3 +66,6 @@ while [[ true ]]; do
     sleep 60
 done
 ```
+
+## How does it work
+The Demo Mode tries to interfere as less as possible with the normal behavior. Whenever a Cam Framebuffer gets taken (`esp_camera_fb_get()`), it replaces the framebuffer with the image from the SD-Card.
