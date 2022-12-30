@@ -1,5 +1,7 @@
 # Hardware Compatibility
 
+See also https://github.com/jomjol/AI-on-the-edge-device/discussions/1732
+
 General Remark: similar "looking" Board can have major differences:
 
 - Processor
