@@ -38,8 +38,10 @@ Below you find some remarks and experiences from the community:
 | AP MEMORY<br/>6404L-35QR<br/>11208<br/>130025G |       | **NOT OK**<br />PSRAM not accessible|
 | AP MEMORY<br/>6404L-3SQR<br/>13100<br/>180026G|       | **NOT OK**<br />PSRAM not accessible|
 | AP MEMORY<br/>6404L-3SQR<br/>11207<br/>130024G|       | **NOT OK**<br />PSRAM not accessible|
+| AP MEMORY<br/>1604M-3SQR<br/>0280A<br/>070036G|       | **NOT OK**<br />2MB only!  |
 | ESP PSRAM64H 462021<br/>1B00286                |       | **okay**                  |
 | ESP PSRAM16M 302020<br/>                       |       | **NOT OK**<br />2MB only! |
+| ESP PSRAM16H 202020<br/>050022G                |       | **NOT OK**<br />2MB only! |
 
 # OV2640 - Camera
 
