@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 For Demo and Testing Purpose, the device can use pre-recorded images.
 
 You need to enable it in the configuration (`TakeImage > Demo`) and also provide the needed files on the SD-Card.

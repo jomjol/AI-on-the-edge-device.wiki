@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # Welcome to the AI-on-the-edge-device wiki!
 
 Artifical inteligence based systems have been established in our every days live. Just think of speech or image recognition. Most of the systems relay on either powerfull processors or a direct connection to the cloud for doing the calculations up there. With the increasing power of modern processors the AI systems are coming closer to the end user - which is usally called **edge compution**.

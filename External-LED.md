@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 ## External LED
 
 The internal flash LED is very close to the camera axis. This results in reflection, especially in case of flat glass surfaces such as for power meters.

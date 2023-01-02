@@ -1,4 +1,9 @@
-Various information is directly accessible over specific REST calls.
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
+# Various information is directly accessible over specific REST calls.
 
 For an up-to-date list search the Github repository for [registered handlers](https://github.com/jomjol/AI-on-the-edge-device/search?q=camuri.uri)
 

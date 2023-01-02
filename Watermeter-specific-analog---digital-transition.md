@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # Understanding the problem
 
 At first, for the most watermeters the default configuration should be work. But the digit, especially the last digit differs in some devices.

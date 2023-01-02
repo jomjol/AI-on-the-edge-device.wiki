@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # Over-The-Air (OTA) Update
 
 You can do an OTA (over-the-air) update via the graphical user interface.

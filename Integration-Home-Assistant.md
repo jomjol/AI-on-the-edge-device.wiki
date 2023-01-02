@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # Integration into Home Assistant
 There are 3 ways to get the data into your Home Assistant:
 1. Using MQTT (Automatically Setup Entities using Homeassistant MQTT Discovery)

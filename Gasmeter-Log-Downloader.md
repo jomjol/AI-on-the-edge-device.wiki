@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 ## **Gasmeter Log-Downloader**
 
 This small tool downloads the logfiles from your ESP32 and stores the last value of the day in an *.csv file.

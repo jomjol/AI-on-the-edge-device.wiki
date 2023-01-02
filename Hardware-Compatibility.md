@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # Hardware Compatibility
 
 See also https://github.com/jomjol/AI-on-the-edge-device/discussions/1732

@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 This page shows some best practices.
 # Camera Placement 
 * Move the Camera as close as possible(~4cm), this will help get rid of reflections.

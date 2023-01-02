@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # Which model should I use?
 
 In the [Graphical Configuration Page](Graphical-configuration), you can choose different models depending on your needs.

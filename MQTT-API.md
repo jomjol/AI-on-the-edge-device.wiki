@@ -1,3 +1,8 @@
+# :bangbang: The Wiki is moving to a new location
+Please continue your studies at https://jomjol.github.io/AI-on-the-edge-device-docs/
+
+---
+
 # General Information
 The device is capable to register to a MQTT broker to publish data and subscribe to specific topics.
 
