@@ -39,6 +39,7 @@ Below you find some remarks and experiences from the community:
 | IPUS<br/>IPS640LS0<br/>1815XBGN                |       | **okay**                  |
 | AP MEMORY<br/>6404L-3SOR<br/>1040H<br/>110089G |       | **okay**                  |
 | AP MEMORY<br/>6404L-3SQR<br/>12205<br/>150047G |       | **okay**<br />8MB              |
+| AP MEMORY<br/>6404L-3SQR<br/>11209<br/>130026G |       | **okay**<br />8MB              
 | AP MEMORY<br/>6404L-350R<br/>1120A<br/>130027G |       | **NOT OK**<br />PSRAM not accessible|
 | AP MEMORY<br/>6404L-35QR<br/>11208<br/>130025G |       | **NOT OK**<br />PSRAM not accessible|
 | AP MEMORY<br/>6404L-3SQR<br/>13100<br/>180026G|       | **NOT OK**<br />PSRAM not accessible|
