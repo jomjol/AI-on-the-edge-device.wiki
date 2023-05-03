@@ -1,1 +1,1 @@
-.
+[Documentation](https://jomjol.github.io/AI-on-the-edge-device-docs/)
