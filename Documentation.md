@@ -1,0 +1,1 @@
+# See here: [Documentation](https://github.com/jomjol/AI-on-the-edge-device.wiki.git)
